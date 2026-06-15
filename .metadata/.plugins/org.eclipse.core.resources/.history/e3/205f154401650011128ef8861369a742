@@ -1,0 +1,10 @@
+package lb;
+
+public class LB9_Find_The_Length_Of_The_Last_Word_In_String {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}

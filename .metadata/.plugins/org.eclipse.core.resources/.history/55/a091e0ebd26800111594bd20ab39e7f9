@@ -1,0 +1,32 @@
+package lb;
+
+public class LB14PangramOrNot {
+
+	public static void main(String[] args) {
+		String pangram = "The quick brown fox jumps over the lazy dog";
+		pangram = pangram.toLowerCase();
+		int pangramLength = pangram.length();
+		if (pangramLength >= 26) {
+			pangram.indexOf('a');
+			pangram.indexOf('b');
+			pangram.indexOf('c');
+			pangram.indexOf('d');
+			pangram.indexOf('e');
+			pangram.indexOf('f');
+			pangram.indexOf('g');
+			pangram.indexOf('h');
+			pangram.indexOf('i');
+			pangram.indexOf('j');
+			pangram.indexOf('k');
+			pangram.indexOf('b');
+			pangram.indexOf('b');
+			pangram.indexOf('b');
+			pangram.indexOf('b');
+			pangram.indexOf('b');
+			pangram.indexOf('b');
+
+		}
+
+	}
+
+}

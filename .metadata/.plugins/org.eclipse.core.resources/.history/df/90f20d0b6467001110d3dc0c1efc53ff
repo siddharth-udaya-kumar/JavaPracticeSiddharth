@@ -1,0 +1,18 @@
+package lb;
+
+import java.util.LinkedHashSet;
+import java.util.Set;
+
+public class LB12Remove_Duplicate_Letters_From_A_String {
+
+	public static void main(String[] args) {
+		String s = "Java";
+		char sArray[] = s.toCharArray();
+		Set<Character> x = new LinkedHashSet<Character>();
+		for (char y : sArray) {
+			x.add(y);
+			System.out.print(x);
+		}
+	}
+
+}

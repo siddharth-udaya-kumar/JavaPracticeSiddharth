@@ -1,0 +1,20 @@
+package lb;
+
+public class LB14PangramOrNot {
+
+	public static void main(String[] args) {
+		String pangram = "The quick brown fox jumps over the azy dog";
+		pangram = pangram.toLowerCase();
+		isPangram(pangram);
+
+	}
+
+	private static boolean isPangram(String pangram) {
+		for (char i = 'a'; i <= 'z'; i++) {
+			if (pangram.length() < 26) {
+				return false;
+			}
+		}
+		return true;
+	}
+}

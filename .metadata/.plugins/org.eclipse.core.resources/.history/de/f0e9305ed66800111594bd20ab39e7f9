@@ -1,0 +1,84 @@
+package lb;
+
+public class LB14PangramOrNot {
+
+	public static void main(String[] args) {
+		String pangram = "The quick brown fox jumps over the lazy dog";
+		pangram = pangram.toLowerCase();
+		char pangramArray[] = pangram.toCharArray();
+		int pangramLength = pangram.length();
+		boolean result = true;
+		for (char pan : pangramArray) {
+			if (pangramLength >= 26) {
+				if (pangram.indexOf(pan) == -1)
+					;
+				result = false;
+			}
+
+		}
+		System.out.println(result);
+		if (!result) {
+			System.out.println("Not a Pangram");
+		} else {
+			System.out.println("Pangram");
+		}
+
+//			if (pangram.indexOf('a') != -1)
+//				;
+//			if (pangram.indexOf('b') != -1)
+//				;
+//			if (pangram.indexOf('c') != -1)
+//				;
+//			if (pangram.indexOf('d') != -1)
+//				;
+//			if (pangram.indexOf('e') != -1)
+//				;
+//			if (pangram.indexOf('f') != -1)
+//				;
+//			if (pangram.indexOf('g') != -1)
+//				;
+//			if (pangram.indexOf('h') != -1)
+//				;
+//			if (pangram.indexOf('i') != -1)
+//				;
+//			if (pangram.indexOf('j') != -1)
+//				;
+//			if (pangram.indexOf('k') != -1)
+//				;
+//			if (pangram.indexOf('l') != -1)
+//				;
+//			if (pangram.indexOf('m') != -1)
+//				;
+//			if (pangram.indexOf('n') != -1)
+//				;
+//			if (pangram.indexOf('o') != -1)
+//				;
+//			if (pangram.indexOf('p') != -1)
+//				;
+//			if (pangram.indexOf('r') != -1)
+//				;
+//			if (pangram.indexOf('s') != -1)
+//				;
+//			if (pangram.indexOf('t') != -1)
+//				;
+//			if (pangram.indexOf('u') != -1)
+//				;
+//			if (pangram.indexOf('v') != -1)
+//				;
+//			if (pangram.indexOf('w') != -1)
+//				;
+//			if (pangram.indexOf('x') != -1)
+//				;
+//			if (pangram.indexOf('y') != -1)
+//				;
+//			if (pangram.indexOf('z') != -1)
+//				;
+//			System.out.println("Pangram");
+//
+//		} else {
+//			System.out.println("Not Pangram");
+//		}
+
+	}
+
+}
